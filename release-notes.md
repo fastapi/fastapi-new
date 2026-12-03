@@ -4,6 +4,7 @@
 
 ### Internal
 
+* ⬆ Bump the github-actions group with 3 updates. PR [#165](https://github.com/fastapi/fastapi-new/pull/165) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump typer from 0.27.3 to 0.29.2. PR [#164](https://github.com/fastapi/fastapi-new/pull/164) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the python-packages group with 5 updates. PR [#163](https://github.com/fastapi/fastapi-new/pull/163) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump pre-commit hooks. PR [#166](https://github.com/fastapi/fastapi-new/pull/166) by [@pr-submit[bot]](https://github.com/apps/pr-submit).
