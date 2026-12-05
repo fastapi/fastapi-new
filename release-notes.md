@@ -4,6 +4,7 @@
 
 ### Internal
 
+* 🔧 Publish coverage reports with Artifact Viewer. PR [#167](https://github.com/fastapi/fastapi-new/pull/167) by [@tiangolo](https://github.com/tiangolo).
 * ⬆ Bump the github-actions group with 3 updates. PR [#165](https://github.com/fastapi/fastapi-new/pull/165) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump typer from 0.27.3 to 0.29.2. PR [#164](https://github.com/fastapi/fastapi-new/pull/164) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the python-packages group with 5 updates. PR [#163](https://github.com/fastapi/fastapi-new/pull/163) by [@dependabot[bot]](https://github.com/apps/dependabot).
