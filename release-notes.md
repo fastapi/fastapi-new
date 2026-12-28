@@ -4,6 +4,7 @@
 
 ### Internal
 
+* 🔒 Generate attestations for PyPI releases. PR [#169](https://github.com/fastapi/fastapi-new/pull/169) by [@tiangolo](https://github.com/tiangolo).
 * 🔨 Get rid of `pull_request_target` trigger in GH workflows. PR [#168](https://github.com/fastapi/fastapi-new/pull/168) by [@YuriiMotov](https://github.com/YuriiMotov).
 * 🔧 Publish coverage reports with Artifact Viewer. PR [#167](https://github.com/fastapi/fastapi-new/pull/167) by [@tiangolo](https://github.com/tiangolo).
 * ⬆ Bump the github-actions group with 3 updates. PR [#165](https://github.com/fastapi/fastapi-new/pull/165) by [@dependabot[bot]](https://github.com/apps/dependabot).
